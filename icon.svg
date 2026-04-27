@@ -1,0 +1,20 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Arka plan -->
+  <rect width="512" height="512" fill="#2563eb" rx="80"/>
+  
+  <!-- İlaç simgesi (hap) -->
+  <g transform="translate(256, 256)">
+    <!-- Hap şekli -->
+    <ellipse cx="0" cy="0" rx="120" ry="80" fill="white" transform="rotate(-45)"/>
+    
+    <!-- Ortadaki çizgi -->
+    <line x1="-60" y1="-60" x2="60" y2="60" stroke="#2563eb" stroke-width="8"/>
+    
+    <!-- Artı işareti -->
+    <line x1="-40" y1="0" x2="40" y2="0" stroke="white" stroke-width="12" stroke-linecap="round"/>
+    <line x1="0" y1="-40" x2="0" y2="40" stroke="white" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Alt yazı -->
+  <text x="256" y="450" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white" text-anchor="middle">MAJISTRAL</text>
+</svg>
